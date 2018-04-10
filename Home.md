@@ -1,8 +1,10 @@
-TODO:
+## TODO:
 * Mobile app.
 * grabthelot functionality
 
-DONE:
+## DONE:
+* GPL 3 licence
+* GDPR
 * Standard hidden for participants
 * Behat testing
 * Unit testing
