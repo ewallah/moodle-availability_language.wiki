@@ -1,8 +1,8 @@
 ## TODO:
 * Mobile app.
-* grabthelot functionality
 
 ## DONE:
+* removal of .gitignore file
 * GPL 3 licence
 * GDPR
 * Standard hidden for participants
