@@ -2,6 +2,7 @@
 * Mobile app.
 
 ## DONE:
+* MOODLE_37_STABLE code coverage changes
 * removal of .gitignore file
 * GPL 3 licence
 * GDPR
@@ -9,4 +10,3 @@
 * Behat testing
 * Unit testing
 * userid bug
-
