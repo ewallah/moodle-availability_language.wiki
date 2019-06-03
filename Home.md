@@ -2,6 +2,7 @@
 * Mobile app.
 
 ## DONE:
+* removal of section 0
 * MOODLE_37_STABLE code coverage changes
 * removal of .gitignore file
 * GPL 3 licence
